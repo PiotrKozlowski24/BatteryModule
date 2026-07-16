@@ -1,25 +1,16 @@
----
-date:
-  - 2026-03-25
-author: "[[Crew/Active/Piotr Kozłowski|Piotr Kozłowski]]"
-tags:
-  - electronics
-  - PCB
-  - sirius2
-document: docs
----
+
 ## Overview
 
 This PCB was created as an upgraded version of the battery module. It has 3 Phoenix and 1 XT60 connectors to combine power from up to 3 separate battery packs into a single power source. There are 2 available places for the XT60 connector.
 
 In addition, the board includes an ATMEGA328P-AU microcontroller (Arduino Uno compatible) and an ADS1110A0IDBVT Analog-to-Digital Converter. These components work together to calculate the remaining battery charge, which can be displayed via an I²C-compatible display.
 
-![[Projects/Sirius2/Electronics/Battery Module/attachments/Images/battery_modules_irl_front.jpg]]
+![Battery Module Front](attachments/Images/battery_modules_irl_front.jpg)
 
-![[Projects/Sirius2/Electronics/Battery Module/attachments/Images/battery_modules_irl_back.jpg]]
+![Battery Module Back](attachments/Images/battery_modules_irl_back.jpg)
 
 ## Schematic
-The board schematic in pdf is [here](schematic.pdf).
+The board schematic in pdf is [here](schematic.pdf)
 
 ## Datasheets
 Here are datasheets of the most important elements of the board.
@@ -27,17 +18,18 @@ Here are datasheets of the most important elements of the board.
 - [ADC ADS1110A0IDBVT](https://www.ti.com/lit/ds/symlink/ads1110.pdf?ts=1750930148220)
 - [Voltage Regulator TLE7274-2D](https://www.mouser.pl/datasheet/2/196/Infineon_TLE7274_2D_DataSheet_v01_02_EN-3360369.pdf)
 ## PCB Layout
-![PCB_Layout](Images/PDB_traces.png)
+![PCB Layout](attachments/Images/PDB_traces.png)
 ## PCB Dimensions
-![PCB_Dimensions](Images/PCB-dimensions.png)
+![PCB Dimensions](attachments/Images/PCB-dimensions.png)
+
 ## 3D View
-![3D_top](Images/3D_view-top.png)
+![3D Top](attachments/Images/3D_view-top.png)
 
-![3D_btm](Images/3D_view-bottom.png)
+![3D Bottom](attachments/Images/3D_view-bottom.png)
 
-![3D_side](Images/3D_view-side.png)
+![3D Side](attachments/Images/3D_view-side.png)
 
-![3D_isometric](Images/3D_view-isometric.png)
+![3D Isometric](attachments/Images/3D_view-isometric.png)
 ## Pinout (view from logo side)
 ### ICSP
 | GND   | MOSI  | +5V   |
@@ -52,7 +44,7 @@ Here are datasheets of the most important elements of the board.
 | +5V   | GND   | SCL   | SDA   |
 |-------|-------|-------|-------|
 
-![Pinouts](Images/pinout.png)
+![Pinout](attachments/Images/pinout.png)
 
 ## How to programm the board?
 
